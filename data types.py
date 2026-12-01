@@ -1,5 +1,5 @@
 fruits = {"mango", "orange", "banana"}
-fruits.add("apple")
+fruits.add("kiwi")
 print(fruits)
 #PYTHON NUMBERS
 x = 35e3
