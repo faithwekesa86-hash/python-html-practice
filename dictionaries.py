@@ -31,8 +31,8 @@ newdict = {
     'country': 'kenya'
 }
 print(newdict)
-if 'country' in newdict:
-    print('yes, "country" is one of the keys in newdict')
+if 'hobby' in newdict:
+    print('yes, "hobby" is one of the keys in newdict')
 newdict['color'] = 'blue'
 print(newdict)
 newdict.update({'hobby': 'dancing'})
@@ -95,4 +95,12 @@ for x, obj in myfamily.items():
     for y in obj:
         print(y + ':', obj[y]) 
           
-        
+class Person:
+  def __init__(self, name):
+    self.name = name
+
+  def __str__(self):
+    return f"Person: {self.name}"
+
+p1 = Person("Emil")
+print(p1)       
