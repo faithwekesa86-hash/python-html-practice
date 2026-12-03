@@ -6,7 +6,7 @@ print(thistuple[2:5])
 print(thistuple[:-3])
 if "apple" in thistuple:
    print('Yes, "apple" is in the fruits tuple')
-
+print(mytuple[:-3])
 
 
 
