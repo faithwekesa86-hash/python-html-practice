@@ -13,7 +13,7 @@ print(oldList[-3:-1])
 myList = ['apple', 'mango', 'kiwi', 'melon']
 if 'apple' in myList:
     print("yes, 'apple' is present in the list")
-myList[0] = 'orange'
+myList[2] = 'orange'
 print(myList)
 myList[1:2] = ['banana', 'cherry']
 print(myList)
