@@ -19,7 +19,7 @@ myList[1:2] = ['banana', 'cherry']
 print(myList)
 myList.insert(1, 'coffee')
 print(myList)
-myList.append('grapes')
+myList.append('tomatoe')
 print(myList)
 tropical = ['papaya', 'passion', 'guava']
 myList.extend(tropical)
