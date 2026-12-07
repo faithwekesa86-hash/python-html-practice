@@ -1,7 +1,7 @@
 a = 'hello world'
 print(len(a))
 txt = 'no one has plans for you'
-print('one' in txt)
+print('has' in txt)
 print('expensive' not in txt)
 if 'expensive' not in txt:
     print('no , "expensive" is not present.')
