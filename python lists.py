@@ -11,8 +11,8 @@ print(oldList[:4])
 print(oldList[2:])
 print(oldList[-3:-1])
 myList = ['apple', 'mango', 'kiwi', 'melon']
-if 'apple' in myList:
-    print("yes, 'apple' is present in the list")
+if 'melon' in myList:
+    print("yes, 'melon' is present in the list")
 myList[2] = 'orange'
 print(myList)
 myList[1:2] = ['banana', 'cherry']

@@ -8,7 +8,7 @@ thistuple = tuple(('apple', 'banana',))
 print(thistuple)
 print(thistuple[0])
 print(thistuple[-1])
-thistuple = ('apple', 'banana', 'cherry', 'orange', 'kiwi', 'melon', 'mango')
+thistuple = ('apple', 'kiwi', 'cherry', 'orange', 'kiwi', 'melon', 'mango')
 print(thistuple[2:5])
 print(thistuple[:-3])
 if "apple" in thistuple:
