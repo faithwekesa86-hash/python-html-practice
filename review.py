@@ -14,5 +14,5 @@ print(mytuple[0])
 thistuple = ('apple', 'banana', 'cherry', 'orange', 'kiwi', 'melon', 'mango')
 print(thistuple[2:5])
 print(thistuple[:-3])
-if "apple" in thistuple:
-   print('Yes, "banana" is in the fruits tuple')
+if "cherry" in thistuple:
+   print('Yes, "cherry" is in the fruits tuple')
