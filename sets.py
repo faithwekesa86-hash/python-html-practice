@@ -16,7 +16,7 @@ myset.update(tropical)
 print(myset)
 myset.remove('papaya')
 print(myset)
-myset.discard('banana')
+myset.discard(1)
 print(myset)
 #pop() method removes a random item
 myset.pop()
