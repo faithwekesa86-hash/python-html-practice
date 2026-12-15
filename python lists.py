@@ -55,7 +55,7 @@ for x in fruits:
     print(newList)
 newList.sort()
 print(newList)
-theseList = ['banana', 'orange', 'cucumber', 'pineapple', 'kiwi']
+theseList = ['grapes', 'orange', 'cucumber', 'pineapple', 'kiwi']
 theseList.sort(reverse = True)
 print(theseList)
 thoseList = theseList.copy()
